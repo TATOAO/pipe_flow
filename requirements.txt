@@ -1,0 +1,1 @@
+processor-pipeline @ git+https://github.com/TATOAO/processor_architecture.git@main#egg=processor-pipeline

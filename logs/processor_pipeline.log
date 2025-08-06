@@ -1,0 +1,256 @@
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.graph:initialize:175 - Graph initialized: graph_1, [<Task pending name='Task-6' coro=<GraphBase._fan_out_pipes() running at /Users/tatoao_mini/Work/pipe_flow/.venv/lib/python3.11/site-packages/processor_pipeline/new_core/graph.py:224>>, <Task pending name='Task-2' coro=<GraphBase.dynamic_fan_in_pipes_task() running at /Users/tatoao_mini/Work/pipe_flow/.venv/lib/python3.11/site-packages/processor_pipeline/new_core/graph.py:71>>, <Task pending name='Task-3' coro=<GraphBase.dynamic_fan_out_pipes_task() running at /Users/tatoao_mini/Work/pipe_flow/.venv/lib/python3.11/site-packages/processor_pipeline/new_core/graph.py:89>>, <Task pending name='Task-4' coro=<GraphBase.dynamic_fan_in_pipes_task() running at /Users/tatoao_mini/Work/pipe_flow/.venv/lib/python3.11/site-packages/processor_pipeline/new_core/graph.py:71>>, <Task pending name='Task-5' coro=<GraphBase.dynamic_fan_out_pipes_task() running at /Users/tatoao_mini/Work/pipe_flow/.venv/lib/python3.11/site-packages/processor_pipeline/new_core/graph.py:89>>]
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.processor:astream:126 - Starting astream processing for graph_1
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.graph:execute:261 - Graph starting processors: chunker_processor_1
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.graph:execute:261 - Graph starting processors: hasher_processor_1
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.processor:execute:351 - Starting execute for ChunkerProcessor_8f352cca-d3c7-4dda-be19-5ef2c61ff1ab with output strategy: ordered
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.processor:execute:351 - Starting execute for HasherProcessor_09be4df4-a88d-48d6-b73d-ce64cf19e298 with output strategy: ordered
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.processor:execute_output_ordered_async_generator:281 - Starting execute_output_ordered_async_generator for ChunkerProcessor_8f352cca-d3c7-4dda-be19-5ef2c61ff1ab
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.processor:execute_output_ordered_async_generator:332 - Starting ordered output for 0 tasks
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.processor:execute_output_ordered_async_generator:281 - Starting execute_output_ordered_async_generator for HasherProcessor_09be4df4-a88d-48d6-b73d-ce64cf19e298
+2025-08-06 13:52:36 | INFO     | __main__:process:26 - sleeping for 0 seconds
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: XX: from output_pipe_chunker_processor_1 to input_pipe_hasher_processor_1
+2025-08-06 13:52:36 | INFO     | __main__:monitor_pipe_hasher_input_task:76 - [hasher processor input] monitor data: ('-5037729193520138476_ccda3cde-1b71-46ee-bb2b-d3358ff0f3d8', 'XX')
+2025-08-06 13:52:36 | INFO     | __main__:process:39 - HasherProcessor input_data: XX
+2025-08-06 13:52:36 | INFO     | __main__:process:26 - sleeping for 0.1 seconds
+2025-08-06 13:52:36 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 0: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:36 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('0_722c5b02-2923-4957-af1d-77013a92ed67', 0)
+2025-08-06 13:52:36 | INFO     | __main__:main:102 - final and final result: 0
+2025-08-06 13:52:36 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 1: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:36 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('1_88f104b7-40f4-4ed4-b6c8-f9c3dd9423c6', 1)
+2025-08-06 13:52:36 | INFO     | __main__:main:102 - final and final result: 1
+2025-08-06 13:52:36 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 2: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:36 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('2_17ef01da-d469-4087-bc8e-eacdafca61a9', 2)
+2025-08-06 13:52:36 | INFO     | __main__:main:102 - final and final result: 2
+2025-08-06 13:52:36 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:36 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 3: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:36 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('3_f6f93fab-078f-427e-91fd-bd5a6ed3cbd3', 3)
+2025-08-06 13:52:36 | INFO     | __main__:main:102 - final and final result: 3
+2025-08-06 13:52:37 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:37 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 4: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:37 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('4_f74a5c01-4b25-44d4-aef8-883e88cb3f49', 4)
+2025-08-06 13:52:37 | INFO     | __main__:main:102 - final and final result: 4
+2025-08-06 13:52:38 | INFO     | __main__:process:26 - sleeping for 2 seconds
+2025-08-06 13:52:38 | INFO     | processor_pipeline.new_core.graph:read_pipe_task:206 - Fan in pipe: XX: from output_pipe_chunker_processor_1 to input_pipe_hasher_processor_1
+2025-08-06 13:52:38 | INFO     | __main__:monitor_pipe_hasher_input_task:76 - [hasher processor input] monitor data: ('-5037729193520138476_b00843ea-6499-4146-959e-8f6ab4dda35c', 'XX')
+2025-08-06 13:52:38 | INFO     | __main__:process:39 - HasherProcessor input_data: XX
+2025-08-06 13:52:38 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:38 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 0: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:38 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('0_2fb14104-40d5-4660-8cb4-6d1240ed5f3d', 0)
+2025-08-06 13:52:38 | INFO     | __main__:main:102 - final and final result: 0
+2025-08-06 13:52:38 | INFO     | __main__:process:26 - sleeping for 2.1 seconds
+2025-08-06 13:52:38 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:38 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 1: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:38 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('1_410bb16d-6501-44d9-aa61-42685284d36e', 1)
+2025-08-06 13:52:38 | INFO     | __main__:main:102 - final and final result: 1
+2025-08-06 13:52:38 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:38 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 2: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:38 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('2_272063fb-f663-4318-b92c-c59559689e3c', 2)
+2025-08-06 13:52:38 | INFO     | __main__:main:102 - final and final result: 2
+2025-08-06 13:52:38 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:38 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 3: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:38 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('3_c346f4c8-4c46-43f4-a517-69d9c754547e', 3)
+2025-08-06 13:52:38 | INFO     | __main__:main:102 - final and final result: 3
+2025-08-06 13:52:39 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:39 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 4: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:39 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('4_d998a9dd-8cfd-443e-a02e-cff0b2100185', 4)
+2025-08-06 13:52:39 | INFO     | __main__:main:102 - final and final result: 4
+2025-08-06 13:52:42 | INFO     | __main__:process:26 - sleeping for 4 seconds
+2025-08-06 13:52:42 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: XX: from output_pipe_chunker_processor_1 to input_pipe_hasher_processor_1
+2025-08-06 13:52:42 | INFO     | __main__:monitor_pipe_hasher_input_task:76 - [hasher processor input] monitor data: ('-5037729193520138476_1f5408d2-3eab-4103-a75c-c2c8cea4e7a3', 'XX')
+2025-08-06 13:52:42 | INFO     | __main__:process:39 - HasherProcessor input_data: XX
+2025-08-06 13:52:42 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:42 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 0: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:42 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('0_f0b1cfa5-b086-4260-b6f4-aba639cdab82', 0)
+2025-08-06 13:52:42 | INFO     | __main__:main:102 - final and final result: 0
+2025-08-06 13:52:42 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:42 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 1: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:42 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('1_b7246363-fdb5-4fed-980e-c3c93be5a8a6', 1)
+2025-08-06 13:52:42 | INFO     | __main__:main:102 - final and final result: 1
+2025-08-06 13:52:42 | INFO     | __main__:process:26 - sleeping for 4.1 seconds
+2025-08-06 13:52:42 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:42 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 2: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:42 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('2_40faad7c-01a9-435e-a589-b118009ba5f1', 2)
+2025-08-06 13:52:42 | INFO     | __main__:main:102 - final and final result: 2
+2025-08-06 13:52:42 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:42 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 3: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:42 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('3_2466b05a-3d47-4025-9dd5-9b2479a0d9ec', 3)
+2025-08-06 13:52:42 | INFO     | __main__:main:102 - final and final result: 3
+2025-08-06 13:52:43 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:43 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 4: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:43 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('4_4a913e35-0d4b-481e-90c9-b10ea711e0bf', 4)
+2025-08-06 13:52:43 | INFO     | __main__:main:102 - final and final result: 4
+2025-08-06 13:52:48 | INFO     | __main__:process:26 - sleeping for 6 seconds
+2025-08-06 13:52:48 | INFO     | processor_pipeline.new_core.graph:read_pipe_task:206 - Fan in pipe: XX: from output_pipe_chunker_processor_1 to input_pipe_hasher_processor_1
+2025-08-06 13:52:48 | INFO     | __main__:monitor_pipe_hasher_input_task:76 - [hasher processor input] monitor data: ('-5037729193520138476_a7a4e50e-c656-4d3c-95ec-09dcb26484a5', 'XX')
+2025-08-06 13:52:48 | INFO     | __main__:process:39 - HasherProcessor input_data: XX
+2025-08-06 13:52:48 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:48 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 0: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:48 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('0_c54e5fdc-8041-4405-ab00-a28df1b284bc', 0)
+2025-08-06 13:52:48 | INFO     | __main__:main:102 - final and final result: 0
+2025-08-06 13:52:48 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:48 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 1: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:48 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('1_facc016b-0a5b-4599-af46-b4d3d79de466', 1)
+2025-08-06 13:52:48 | INFO     | __main__:main:102 - final and final result: 1
+2025-08-06 13:52:48 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:48 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 2: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:48 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('2_1c624cc4-6d5c-4184-a8f8-efdec59a2cb8', 2)
+2025-08-06 13:52:48 | INFO     | __main__:main:102 - final and final result: 2
+2025-08-06 13:52:48 | INFO     | __main__:process:26 - sleeping for 6.1 seconds
+2025-08-06 13:52:48 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:48 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 3: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:48 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('3_3e6ed553-d423-4e94-b5e3-28bd7b59a3a8', 3)
+2025-08-06 13:52:48 | INFO     | __main__:main:102 - final and final result: 3
+2025-08-06 13:52:49 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:49 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 4: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:49 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('4_f3ce126e-59b7-44ea-8b5e-c37434e7ae38', 4)
+2025-08-06 13:52:49 | INFO     | __main__:main:102 - final and final result: 4
+2025-08-06 13:52:56 | INFO     | __main__:process:26 - sleeping for 8 seconds
+2025-08-06 13:52:56 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: XX: from output_pipe_chunker_processor_1 to input_pipe_hasher_processor_1
+2025-08-06 13:52:56 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: OO: from output_pipe_chunker_processor_1 to input_pipe_hasher_processor_1
+2025-08-06 13:52:56 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: OO: from output_pipe_chunker_processor_1 to input_pipe_hasher_processor_1
+2025-08-06 13:52:56 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: OO: from output_pipe_chunker_processor_1 to input_pipe_hasher_processor_1
+2025-08-06 13:52:56 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: OO: from output_pipe_chunker_processor_1 to input_pipe_hasher_processor_1
+2025-08-06 13:52:56 | INFO     | __main__:monitor_pipe_hasher_input_task:76 - [hasher processor input] monitor data: ('-5037729193520138476_02b498f9-4a65-4386-a54e-5b2ff332afcb', 'XX')
+2025-08-06 13:52:56 | INFO     | __main__:monitor_pipe_hasher_input_task:76 - [hasher processor input] monitor data: ('5023936158785682188_873adc83-4370-4a48-9a1b-48ce38c738c9', 'OO')
+2025-08-06 13:52:56 | INFO     | __main__:monitor_pipe_hasher_input_task:76 - [hasher processor input] monitor data: ('5023936158785682188_e402c4ea-efd7-4736-b85d-e8d5d15f6ccd', 'OO')
+2025-08-06 13:52:56 | INFO     | __main__:monitor_pipe_hasher_input_task:76 - [hasher processor input] monitor data: ('5023936158785682188_77ebd0da-19ed-4d54-a31c-aa8639d95704', 'OO')
+2025-08-06 13:52:56 | INFO     | __main__:monitor_pipe_hasher_input_task:76 - [hasher processor input] monitor data: ('5023936158785682188_10e88263-987b-4d08-bb3b-7557d1990952', 'OO')
+2025-08-06 13:52:56 | INFO     | __main__:process:39 - HasherProcessor input_data: XX
+2025-08-06 13:52:56 | INFO     | __main__:process:39 - HasherProcessor input_data: OO
+2025-08-06 13:52:56 | INFO     | __main__:process:39 - HasherProcessor input_data: OO
+2025-08-06 13:52:56 | INFO     | __main__:process:39 - HasherProcessor input_data: OO
+2025-08-06 13:52:56 | INFO     | __main__:process:39 - HasherProcessor input_data: OO
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 0: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:56 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('0_d65f2732-eaf7-4f0e-8e6c-67d468aba61f', 0)
+2025-08-06 13:52:56 | INFO     | __main__:main:102 - final and final result: 0
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 1: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:56 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('1_2508981c-bde6-4cd1-9ea3-71795f5f1e26', 1)
+2025-08-06 13:52:56 | INFO     | __main__:main:102 - final and final result: 1
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 2: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:56 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('2_a2f52d17-e2ab-4d17-ac11-dc4860624a02', 2)
+2025-08-06 13:52:56 | INFO     | __main__:main:102 - final and final result: 2
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:56 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 3: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:56 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('3_ab4a56f7-2edf-402c-ae5e-31a0fea83803', 3)
+2025-08-06 13:52:56 | INFO     | __main__:main:102 - final and final result: 3
+2025-08-06 13:52:57 | INFO     | __main__:process:26 - sleeping for 8.1 seconds
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: OO: from output_pipe_chunker_processor_1 to input_pipe_hasher_processor_1
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_input_task:76 - [hasher processor input] monitor data: ('5023936158785682188_9e83df8e-76a2-45bd-a1b6-5c280c2419da', 'OO')
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.processor:execute_output_ordered_async_generator:340 - execute_output_ordered_async_generator completed for ChunkerProcessor_8f352cca-d3c7-4dda-be19-5ef2c61ff1ab
+2025-08-06 13:52:57 | INFO     | __main__:process:39 - HasherProcessor input_data: OO
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.processor:execute:391 - Execute completed for ChunkerProcessor_8f352cca-d3c7-4dda-be19-5ef2c61ff1ab
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.processor:execute_output_ordered_async_generator:332 - Starting ordered output for 0 tasks
+2025-08-06 13:52:57 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:57 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:57 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:57 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 4: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 0: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 1: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 2: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 3: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 4: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 0: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 1: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 2: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 3: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 4: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 0: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 1: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 2: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 3: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('4_54c03543-458a-4943-9888-01cac17f92fa', 4)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('0_3565bb7b-bf13-48c1-838d-9b339cb358f8', 0)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('1_476e3022-40d3-4c16-bab5-3c3c4fcfdc6d', 1)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('2_4b62cacb-7589-45cc-9110-1f43798e8f30', 2)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('3_79c8168d-2784-44f4-a0eb-56d282adc520', 3)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('4_ad2103e3-54f0-4c65-a73b-de08fc38dbf3', 4)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('0_914e6051-8f29-4f23-b93a-2ea9013d1eb7', 0)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('1_b685c5be-8431-4d78-8a3e-d37c2e76d5f5', 1)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('2_6411fc1c-73b8-4fcc-bdd4-76e6cec59f11', 2)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('3_4a333a58-b602-41d6-aefe-a2006d5750d6', 3)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('4_6b5805bb-0224-440e-ab87-e854c86272a1', 4)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('0_e6e81197-4065-4440-942e-4da5379d8045', 0)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('1_88c4d0cc-1836-49ff-a239-e8dd8c38b340', 1)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('2_2ce9862f-ff66-41df-9625-469f46eb1d48', 2)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('3_c4bfe2c5-fef1-4dbd-af11-510e24343c90', 3)
+2025-08-06 13:52:57 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 4
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 0
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 1
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 2
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 3
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 4
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 0
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 1
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 2
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 3
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 4
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 0
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 1
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 2
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 3
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 4: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 0: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 1: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 2: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 3: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('4_0ae74bd9-ca5a-4736-9dcd-652e1809a1b8', 4)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('0_8a30b168-f327-480c-bc36-e1d17cbfb699', 0)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('1_61d902cd-c897-4dc7-abaa-00e1cee7b683', 1)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('2_ffc93573-f960-48fe-bf33-1348f2365c5a', 2)
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('3_3324d422-c71d-4e9c-879a-2ecd62599bef', 3)
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 4
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 0
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 1
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 2
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 3
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 4: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('4_2b8a837a-e180-4a7c-97ae-c46ca7ef357a', 4)
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 4
+2025-08-06 13:52:57 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 0: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('0_34f9fbe8-3240-401c-b154-202ada5be85a', 0)
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 0
+2025-08-06 13:52:57 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 1: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('1_e3383491-39a0-47f5-9bbc-eb50ebfd1495', 1)
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 1
+2025-08-06 13:52:57 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 2: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('2_410019a3-1c90-4513-8b78-63b6304eeeec', 2)
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 2
+2025-08-06 13:52:57 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 3: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('3_9e2a3376-3084-4dc3-a8f6-f845fb77524e', 3)
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 3
+2025-08-06 13:52:57 | INFO     | __main__:process:44 - HasherProcessor sleeping for 0.1 seconds
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.graph:_fan_out_pipes:231 - Fan out pipe: 4: from output_pipe_hasher_processor_1 to output_pipe_graph_1
+2025-08-06 13:52:57 | INFO     | __main__:monitor_pipe_hasher_output_task:84 - [hasher processor output] monitor data: ('4_0df179e2-26a4-46e5-a01c-99d6cb5e6ff0', 4)
+2025-08-06 13:52:57 | INFO     | __main__:main:102 - final and final result: 4
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.processor:execute_output_ordered_async_generator:340 - execute_output_ordered_async_generator completed for HasherProcessor_09be4df4-a88d-48d6-b73d-ce64cf19e298
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.processor:execute:391 - Execute completed for HasherProcessor_09be4df4-a88d-48d6-b73d-ce64cf19e298
+2025-08-06 13:52:57 | INFO     | processor_pipeline.new_core.processor:astream:135 - Completed astream processing for graph_1, yielded 50 messages
+2025-08-06 13:52:57 | INFO     | __main__:main:108 - Time taken: 21.017767190933228 seconds
